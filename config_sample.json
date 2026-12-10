@@ -1,0 +1,18 @@
+
+{
+  "auth_method": "certificate",
+  "tenant": "00000000-0000-0000-0000-000000000000",
+  "client_id": "11111111-1111-1111-1111-111111111111",
+  "site_urls": [
+    "https://contoso-my.sharepoint.com/personal/jdoe_contoso_com"
+  ],
+  "certificate": {
+    "vault": {
+      "path": "onedrive/cleanup-cert",
+      "url": "https://vault.example.com:8200",
+      "kv": "secret",
+      "token": "hvs.xxxxxxxxxxxxxxxx",
+      "ca_path": "/etc/pki/vault-ca.pem"
+    }
+  }
+}
